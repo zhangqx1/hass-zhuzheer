@@ -1,0 +1,66 @@
+{
+  "title": "住这儿门禁",
+  "config": {
+    "step": {
+      "user": {
+        "title": "接入住这儿门禁",
+        "description": "输入手机号可接收短信验证码；也可以留空手机号，改填从自己已登录 App 获取的访问令牌。两者都填写时优先使用短信登录。",
+        "data": {
+          "mobile": "手机号（推荐）",
+          "access_token": "访问令牌（备用）",
+          "project_code": "小区项目编码（可选）"
+        },
+        "data_description": {
+          "access_token": "不要包含 Bearer 前缀。",
+          "project_code": "留空时使用住这儿 App 当前选择的主小区。"
+        }
+      },
+      "sms": {
+        "title": "输入短信验证码",
+        "description": "6 位验证码已发送到该手机号。验证码只使用一次，不会保存。",
+        "data": {
+          "sms_code": "短信验证码"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新连接住这儿",
+        "description": "原认证信息已过期。输入手机号进行短信登录，或输入新的访问令牌。",
+        "data": {
+          "mobile": "手机号",
+          "access_token": "新访问令牌"
+        }
+      },
+      "reauth_sms": {
+        "title": "输入短信验证码",
+        "description": "请输入刚刚收到的 6 位验证码。",
+        "data": {
+          "sms_code": "短信验证码"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接住这儿服务",
+      "captcha_required": "住这儿要求该设备先完成图片验证码，请在 App 中登录后改用访问令牌配置",
+      "invalid_auth": "访问令牌无效或已过期",
+      "invalid_mobile": "请输入有效的中国大陆手机号",
+      "invalid_sms_code": "短信验证码错误或已过期",
+      "missing_credentials": "手机号和访问令牌至少填写一项",
+      "no_project": "账号没有主小区，请先在 App 中选择",
+      "sms_failed": "短信验证码发送失败",
+      "unknown": "住这儿返回了无法识别的数据"
+    },
+    "abort": {
+      "already_configured": "该账号和小区已经配置",
+      "reauth_successful": "认证信息已更新",
+      "reauth_failed": "集成配置项已经不存在",
+      "sms_session_expired": "短信登录会话已过期，请重新开始"
+    }
+  },
+  "entity": {
+    "button": {
+      "open": {
+        "name": "开门"
+      }
+    }
+  }
+}

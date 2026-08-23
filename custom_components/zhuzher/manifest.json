@@ -1,0 +1,10 @@
+{
+  "domain": "zhuzher",
+  "name": "住这儿门禁",
+  "codeowners": [],
+  "config_flow": true,
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.2.0"
+}

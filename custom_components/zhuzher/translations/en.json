@@ -1,0 +1,66 @@
+{
+  "title": "Zhuzher Access Control",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Zhuzher",
+        "description": "Enter a mobile number to receive an SMS code, or leave it blank and enter an access token captured from your own logged-in app. If both are entered, SMS login is used.",
+        "data": {
+          "mobile": "Mobile number (recommended)",
+          "access_token": "Access token (alternative)",
+          "project_code": "Project code (optional)"
+        },
+        "data_description": {
+          "access_token": "Do not include the Bearer prefix.",
+          "project_code": "Leave blank to use the main community selected in the app."
+        }
+      },
+      "sms": {
+        "title": "Enter SMS code",
+        "description": "A six-digit code was sent to the mobile number. It is used once and is not stored.",
+        "data": {
+          "sms_code": "SMS code"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect Zhuzher",
+        "description": "The previous credentials expired. Enter a mobile number for SMS login, or a replacement access token.",
+        "data": {
+          "mobile": "Mobile number",
+          "access_token": "New access token"
+        }
+      },
+      "reauth_sms": {
+        "title": "Enter SMS code",
+        "description": "Enter the six-digit code that was just sent.",
+        "data": {
+          "sms_code": "SMS code"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to Zhuzher",
+      "captcha_required": "Zhuzher requires an image captcha on this device. Log in with the app and use an access token instead",
+      "invalid_auth": "The access token is invalid or expired",
+      "invalid_mobile": "Enter a valid mainland China mobile number",
+      "invalid_sms_code": "The SMS code is invalid or expired",
+      "missing_credentials": "Enter either a mobile number or an access token",
+      "no_project": "No main community was found; select one in the app first",
+      "sms_failed": "The SMS code could not be sent",
+      "unknown": "Zhuzher returned an unexpected response"
+    },
+    "abort": {
+      "already_configured": "This account and community are already configured",
+      "reauth_successful": "Authentication updated successfully",
+      "reauth_failed": "The integration entry no longer exists",
+      "sms_session_expired": "The SMS login session expired; start again"
+    }
+  },
+  "entity": {
+    "button": {
+      "open": {
+        "name": "Open"
+      }
+    }
+  }
+}
